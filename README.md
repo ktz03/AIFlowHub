@@ -1,5 +1,9 @@
 # AIFlowHub
 
+![AIFlowHub 工作流演示：载入模板、拖动记忆节点并搜索节点库](./images/aiflowhub-workflow-demo.gif)
+
+从内置模板打开对话流程，在画布上拖动记忆节点，再到节点库搜索组件。
+
 🚀 下一代多模型 AI 应用工厂：说话即搭建，拖拽即上线，云端+本地一盘棋，内置企业级用量与评测闭环。
 
 **Community continuation of [Flowise](https://github.com/FlowiseAI/Flowise)** — **independent maintenance since Jan 2026（早于官方 EOL）**。上游于 2026-07 Code Freeze、2026-08 Archive（[Future of Flowise](https://github.com/FlowiseAI/Flowise/discussions/6727)）；本仓库在社区关闭前即已完成品牌化与深度扩展，EOL 后继续以 Public Continuation 接受贡献：Skill-driven NL→Workflow、多源异构 LLM、Cloud+Local Hybrid Inference，以及 Quota / Cost / Eval 治理闭环。
@@ -37,6 +41,8 @@ AIFlowHub 在 Flowise 之上扩展「多模型统一接入 + 自然语言生成�
 -   配额、成本、评测、审计等运营治理场景
 
 当前版本基于 Flowise `2.2.7` 演进，采用 PNPM Monorepo 组织前后端与组件库。
+
+[查看客服工作流与聊天界面的历史截图](./images/aiflowhub-workflow-example.png)。
 
 ## 相对 Flowise 的定位
 
